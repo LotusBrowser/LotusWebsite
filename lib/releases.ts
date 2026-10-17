@@ -1,20 +1,13 @@
-import { createHash } from "node:crypto";
-import { createReadStream } from "node:fs";
-import { readdir, readFile, stat } from "node:fs/promises";
-import path from "node:path";
+import { LOTUS_API_URL } from "../app/config/site";
 
 /**
- * Release discovery for the Lotus desktop app. Everything is derived from
- * public/versions/<major.minor.patch>/Lotus.Installer.exe, so releasing is just
- * adding a folder (plus an optional notes.txt) and deploying.
+ * Release data for the website. The manifest and installers are served by the separate Lotus API
+ * project (api.browselotus.net); nothing is read from this repo's disk any more.
+ * Failures resolve to "no releases" so pages fall back to the previous versions page.
  */
-const VERSIONS_DIR = path.join(process.cwd(), "public", "versions");
-export const INSTALLER = "Lotus.Installer.exe";
-const SEMVER = /^(\d+)\.(\d+)\.(\d+)$/;
-
 export type Release = {
   version: string;
-  /** Relative on purpose: Lotus refuses anything that isn't https://browselotus.net. */
+  /** Absolute URL of the installer on api.browselotus.net. */
   url: string;
   sha256: string;
   size: number;
@@ -23,74 +16,23 @@ export type Release = {
   date: string;
 };
 
-function parse(v: string): [number, number, number] {
-  const m = SEMVER.exec(v)!;
-  return [Number(m[1]), Number(m[2]), Number(m[3])];
-}
-
-export function compareVersions(a: string, b: string): number {
-  const x = parse(a);
-  const y = parse(b);
-  for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] - y[i];
-  return 0;
-}
-
-function sha256(file: string): Promise<string> {
-  return new Promise((resolve, reject) => {
-    const hash = createHash("sha256");
-    createReadStream(file)
-      .on("data", (chunk) => hash.update(chunk))
-      .on("end", () => resolve(hash.digest("hex")))
-      .on("error", reject);
-  });
-}
-
-export function installerUrl(version: string): string {
-  return `/versions/${version}/${INSTALLER}`;
-}
-
-/** All releases, newest first. Empty if there are none. */
-export async function getReleases(): Promise<Release[]> {
-  let entries;
+async function api<T>(path: string): Promise<T | undefined> {
   try {
-    entries = await readdir(VERSIONS_DIR, { withFileTypes: true });
+    const res = await fetch(`${LOTUS_API_URL}${path}`, { next: { revalidate: 300 } });
+    if (!res.ok) return undefined;
+    return (await res.json()) as T;
   } catch {
-    return [];
+    return undefined;
   }
+}
 
-  const releases: Release[] = [];
-  for (const e of entries) {
-    if (!e.isDirectory() || !SEMVER.test(e.name)) continue;
-    const dir = path.join(VERSIONS_DIR, e.name);
-    const exe = path.join(dir, INSTALLER);
-
-    let info;
-    try {
-      info = await stat(exe);
-    } catch {
-      continue; // folder without an installer: not a release
-    }
-
-    let notes: string | undefined;
-    try {
-      notes = (await readFile(path.join(dir, "notes.txt"), "utf8")).trim().slice(0, 500) || undefined;
-    } catch {
-      // notes are optional
-    }
-
-    releases.push({
-      version: e.name,
-      url: installerUrl(e.name),
-      sha256: await sha256(exe),
-      size: info.size,
-      notes,
-      date: info.mtime.toISOString(),
-    });
-  }
-
-  return releases.sort((a, b) => compareVersions(b.version, a.version));
+/** All releases, newest first. Empty if there are none or the API is unreachable. */
+export async function getReleases(): Promise<Release[]> {
+  const data = await api<{ versions?: Release[] }>("/versions");
+  return data?.versions ?? [];
 }
 
 export async function getLatestRelease(): Promise<Release | undefined> {
-  return (await getReleases())[0];
+  const data = await api<Release>("/update");
+  return data?.version && data.url ? data : undefined;
 }

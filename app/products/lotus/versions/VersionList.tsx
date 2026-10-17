@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { LOTUS_API_URL } from "../../../config/site";
 
 type Release = {
   version: string;
@@ -11,7 +12,7 @@ type Release = {
   date: string;
 };
 
-type Manifest = { version: string; versions?: Release[] };
+type VersionsResponse = { latest: string | null; versions: Release[] };
 
 function formatSize(bytes: number): string {
   if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
@@ -32,14 +33,14 @@ export default function VersionList() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch("/api/update")
+    fetch(`${LOTUS_API_URL}/versions`)
       .then((res) => {
         if (!res.ok) throw new Error(String(res.status));
-        return res.json() as Promise<Manifest>;
+        return res.json() as Promise<VersionsResponse>;
       })
       .then((data) => {
         if (cancelled) return;
-        setLatest(data.version);
+        setLatest(data.latest ?? "");
         setReleases(data.versions ?? []);
       })
       .catch(() => !cancelled && setError(true));
