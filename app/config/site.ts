@@ -1,5 +1,5 @@
-// Release manifest + installers live on the separate Lotus API project (api.browselotus.net).
-export const LOTUS_API_URL = process.env.NEXT_PUBLIC_LOTUS_API_URL ?? 'https://api.browselotus.net';
+// Installers are published as GitHub Releases on this repo (tag = version, e.g. 0.6.0 or v0.6.0).
+export const RELEASES_REPO = process.env.LOTUS_RELEASES_REPO ?? 'LotusBrowser/LotusReleases';
 
 export const SITE = {
   name: 'Lotus',
@@ -19,7 +19,7 @@ export const PRODUCTS = {
       'A fast, quiet browser for Windows. Tabs, bookmarks and downloads without the clutter, with searches on DuckDuckGo.',
     shortBlurb: 'A fast, quiet browser for Windows',
     href: '/products/lotus',
-    // Fallback only: pages resolve the newest installer from the Lotus API (api.browselotus.net).
+    // Fallback only: pages resolve the newest installer from GitHub Releases.
     downloadUrl: '/products/lotus/versions',
     sourceUrl: 'https://github.com/LotusBrowser/Lotus.Source',
     tags: ['Windows 10 & 11', 'Free']

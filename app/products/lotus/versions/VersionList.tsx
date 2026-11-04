@@ -1,18 +1,4 @@
-"use client";
-
-import { useEffect, useState } from "react";
-import { LOTUS_API_URL } from "../../../config/site";
-
-type Release = {
-  version: string;
-  url: string;
-  sha256: string;
-  size: number;
-  notes?: string;
-  date: string;
-};
-
-type VersionsResponse = { latest: string | null; versions: Release[] };
+import type { Release } from "../../../../lib/releases";
 
 function formatSize(bytes: number): string {
   if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
@@ -26,33 +12,9 @@ function formatDate(iso: string): string {
     : d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
 }
 
-export default function VersionList() {
-  const [releases, setReleases] = useState<Release[] | null>(null);
-  const [latest, setLatest] = useState<string>("");
-  const [error, setError] = useState(false);
+export default function VersionList({ releases }: { releases: Release[] }) {
+  const latest = releases[0]?.version ?? "";
 
-  useEffect(() => {
-    let cancelled = false;
-    fetch(`${LOTUS_API_URL}/versions`)
-      .then((res) => {
-        if (!res.ok) throw new Error(String(res.status));
-        return res.json() as Promise<VersionsResponse>;
-      })
-      .then((data) => {
-        if (cancelled) return;
-        setLatest(data.latest ?? "");
-        setReleases(data.versions ?? []);
-      })
-      .catch(() => !cancelled && setError(true));
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  if (error) {
-    return <p className="version-status">Couldn&apos;t load the release list right now. Please try again in a moment.</p>;
-  }
-  if (!releases) return <p className="version-status">Loading versions&hellip;</p>;
   if (releases.length === 0) return <p className="version-status">No releases are available yet.</p>;
 
   return (
@@ -72,10 +34,12 @@ export default function VersionList() {
             {[formatDate(release.date), formatSize(release.size)].filter(Boolean).join(" · ")}
           </p>
           {release.notes && <p className="version-notes">{release.notes}</p>}
-          <details className="version-hash">
-            <summary>SHA-256</summary>
-            <code>{release.sha256}</code>
-          </details>
+          {release.sha256 && (
+            <details className="version-hash">
+              <summary>SHA-256</summary>
+              <code>{release.sha256}</code>
+            </details>
+          )}
         </li>
       ))}
     </ul>

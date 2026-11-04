@@ -1,12 +1,14 @@
 import { NextResponse } from "next/server";
-import { LOTUS_API_URL } from "../../config/site";
+import { getLatestRelease } from "../../../lib/releases";
 
 /**
- * The update manifest moved to the Lotus API project: https://api.browselotus.net/update
- * Kept as a permanent redirect so nothing that still points at browselotus.net/api/update breaks.
+ * Update manifest for Lotus, built from the newest GitHub Release on LotusBrowser/LotusReleases.
+ * Same shape as before: { version, url, sha256, size, notes, date }.
  */
-export const dynamic = "force-static";
+export const revalidate = 300;
 
-export function GET() {
-  return NextResponse.redirect(`${LOTUS_API_URL}/update`, 308);
+export async function GET() {
+  const latest = await getLatestRelease();
+  if (!latest) return NextResponse.json({ error: "No releases available" }, { status: 503 });
+  return NextResponse.json(latest);
 }
