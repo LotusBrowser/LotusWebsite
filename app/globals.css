@@ -1107,6 +1107,14 @@ table.data-table tr:last-child td { border-bottom: none; }
 
 .promo .links { display: flex; justify-content: center; margin-top: 1.25rem; }
 
+@media (min-width: 681px) {
+  .product-grid .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+.plain-list { margin: 1rem 0 0; padding: 0; list-style: disc; }
+.page-card ul.plain-list { padding-left: 1.25rem; list-style: disc; }
+.plain-list li { margin: 0.4rem 0; color: var(--plum-soft); font-size: 0.95rem; }
+
 @media (max-width: 680px) {
   .stat-row { grid-template-columns: 1fr; padding: 1.5rem 1rem 0; }
   .product-section { padding: 3rem 1rem 1rem; }

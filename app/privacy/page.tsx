@@ -5,9 +5,9 @@ export default function Page() {
     <section className="doc mx-auto w-full max-w-3xl px-4 py-10 sm:py-14">
       <div className="page-card">
     <h1>Privacy Policy</h1>
-    <p className="effective">Last updated: October 11, 2026</p>
+    <p className="effective">Last updated: November 28, 2026</p>
 
-    <p>This Privacy Policy explains how information is collected, used, and shared in connection with Lotus Browser and SysInfo by Lotus (each a &quot;Product&quot;, together the &quot;Software&quot;), the Lotus share service at share.browselotus.net (the &quot;Share Service&quot;), and this website (the &quot;Site&quot;). Lotus is built around the idea that your data is your own business, so we&apos;ve tried to keep collection to the minimum needed to make each Product work.</p>
+    <p>This Privacy Policy explains how information is collected, used, and shared in connection with Lotus Browser, SysInfo by Lotus and LotusPlay (each a &quot;Product&quot;, together the &quot;Software&quot;), the Lotus share service at share.browselotus.net (the &quot;Share Service&quot;), and this website (the &quot;Site&quot;). Lotus is built around the idea that your data is your own business, so we&apos;ve tried to keep collection to the minimum needed to make each Product work.</p>
 
     <nav className="toc" aria-label="Table of contents">
       <p className="toc-title">On this page</p>
@@ -30,7 +30,9 @@ export default function Page() {
     </nav>
 
     <h2 id="overview">1. Overview</h2>
-    <p>Both Products are locally-run programs. Lotus Browser renders pages and stores your tabs, bookmarks, history, and downloads on your own device. SysInfo reads your system specifications and writes a report to your own device. Neither Product sends that information to us unless you choose to, and the one place that can happen, SysInfo&apos;s optional online sharing, is described in Section 6.</p>
+    <p>All three Products are locally-run programs. Lotus Browser renders pages and stores your tabs, bookmarks, history, and downloads on your own device. SysInfo reads your system specifications and writes a report to your own device. None of the Products sends that information to us unless you choose to, and the one place that can happen, SysInfo&apos;s optional online sharing, is described in Section 6.</p>
+
+    <p>LotusPlay is a locally-run Windows app that connects to your own PlayStation console. To find your console it signs in to PlayStation Network, which is operated by Sony Interactive Entertainment and governed by Sony&apos;s own privacy policy. Your PlayStation sign-in goes to Sony, not to us.</p>
 
     <h2 id="site-data">2. Information collected by this website</h2>
     <p>When you visit this Site, our web host may automatically log standard technical information, such as your IP address, browser type, operating system, referring page, and the pages you view, for the purpose of operating the Site and understanding aggregate traffic. This Site does not use advertising trackers or sell any data collected here.</p>

@@ -5,9 +5,9 @@ export default function Page() {
     <section className="doc mx-auto w-full max-w-3xl px-4 py-10 sm:py-14">
       <div className="page-card">
     <h1>Terms of Service</h1>
-    <p className="effective">Last updated: October 11, 2026</p>
+    <p className="effective">Last updated: November 28, 2026</p>
 
-    <p>These Terms of Service (&quot;Terms&quot;) govern your use of this website (the &quot;Site&quot;) and your download and use of Lotus Browser and SysInfo by Lotus (each a &quot;Product&quot;, together the &quot;Software&quot;), as well as the Lotus share service at share.browselotus.net (the &quot;Share Service&quot;). By downloading, installing, or using the Software or the Share Service, you agree to these Terms. If you do not agree, do not download or use them.</p>
+    <p>These Terms of Service (&quot;Terms&quot;) govern your use of this website (the &quot;Site&quot;) and your download and use of Lotus Browser, SysInfo by Lotus and LotusPlay (each a &quot;Product&quot;, together the &quot;Software&quot;), as well as the Lotus share service at share.browselotus.net (the &quot;Share Service&quot;). By downloading, installing, or using the Software or the Share Service, you agree to these Terms. If you do not agree, do not download or use them.</p>
 
     <nav className="toc" aria-label="Table of contents">
       <p className="toc-title">On this page</p>
@@ -29,6 +29,7 @@ export default function Page() {
     </nav>
 
     <h2 id="license">1. Software license</h2>
+    <p>LotusPlay is closed-source software provided free of charge for personal use, and is not covered by the License below. You may not copy, redistribute, reverse engineer or sell it, except where the licences of its bundled open-source components (such as Nixani Engine, which is under the GNU AGPL v3) give you those rights for those components.</p>
     <p>Lotus Browser and SysInfo are provided to you free of charge and are licensed under the Lotus Source-Available License (the &quot;License&quot;). The full text is on our <a href="/license">Software License</a> page and is published with each Product&apos;s source code.</p>
     <p>In short, the License lets you download, view, and run the Software, and modify it for your own personal use. It does not let you distribute, publish, sublicense, or sell the Software or any modified version of it, or use it for commercial purposes. If these Terms and the License differ on your rights in the Software, the License controls.</p>
 
@@ -55,7 +56,7 @@ export default function Page() {
     </ul>
 
     <h2 id="third-party">5. Third-party services</h2>
-    <p>Lotus Browser&apos;s address bar and new tab search are powered by DuckDuckGo. Your use of DuckDuckGo&apos;s search service is subject to DuckDuckGo&apos;s own terms and privacy practices, which we do not control. Any website you visit using Lotus Browser is likewise governed by that website&apos;s own terms and policies. Our source code and some downloads may be hosted on GitHub, and sign-in on this Site uses Discord, each under their own terms. We are not responsible for the content, availability, or practices of third-party sites or services.</p>
+    <p>Lotus Browser&apos;s address bar and new tab search are powered by DuckDuckGo. Your use of DuckDuckGo&apos;s search service is subject to DuckDuckGo&apos;s own terms and privacy practices, which we do not control. Any website you visit using Lotus Browser is likewise governed by that website&apos;s own terms and policies. Our source code and some downloads may be hosted on GitHub, and sign-in on this Site uses Discord, each under their own terms. LotusPlay is a third-party app that is not affiliated with or endorsed by Sony Interactive Entertainment. It connects to your own PlayStation console and signs in with PlayStation Network, and your use of those is subject to Sony&apos;s terms and policies. PlayStation, PS4, PS5 and DualSense are trademarks of Sony Interactive Entertainment. We are not responsible for the content, availability, or practices of third-party sites or services.</p>
 
     <h2 id="updates">6. Updates and availability</h2>
     <p>We may release updated versions of the Software from time to time, which may add, change, or remove features. We do not guarantee that any particular version of the Software, the Share Service, or this Site will remain available indefinitely, and we may modify or discontinue any of them at any time without liability to you.</p>

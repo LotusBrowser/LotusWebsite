@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { FaBars, FaBoxOpen, FaChevronDown, FaDesktop, FaGlobe, FaHandHoldingHeart, FaHome, FaTicketAlt, FaTimes } from "react-icons/fa";
+import { FaBars, FaBoxOpen, FaChevronDown, FaDesktop, FaGamepad, FaGlobe, FaHandHoldingHeart, FaHome, FaTicketAlt, FaTimes } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import { PRODUCT_LIST, SITE } from "../config/site";
 import SignIn from "./SignIn";
@@ -17,6 +17,7 @@ const LINKS_AFTER = [
 const PRODUCT_ICONS: Record<string, IconType> = {
   lotus: FaGlobe,
   sysinfo: FaDesktop,
+  play: FaGamepad,
 };
 
 export default function NavBar() {

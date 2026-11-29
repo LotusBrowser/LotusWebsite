@@ -34,7 +34,18 @@ export const PRODUCTS = {
     downloadUrl: 'https://github.com/LotusBrowser/SysInfo/releases/latest',
     sourceUrl: 'https://github.com/LotusBrowser/SysInfo',
     tags: ['Windows x64', 'Linux x64', 'Free', 'Source-available']
+  },
+  play: {
+    slug: 'play',
+    name: 'LotusPlay',
+    blurb:
+      'A third-party PlayStation Remote Play app for Windows. Stream your PS4 or PS5 to your PC with upscaling, a latency readout and quick controls, no browser tab required.',
+    shortBlurb: 'Third-party PS Remote Play for Windows',
+    href: '/products/play',
+    downloadUrl: 'https://github.com/LotusBrowser/LotusPlay/releases/latest',
+    engineSourceUrl: 'https://github.com/Nixani/nixani-engine',
+    tags: ['Windows x64', 'Free', 'Closed source', 'Third-party']
   }
 };
 
-export const PRODUCT_LIST = [PRODUCTS.lotus, PRODUCTS.sysinfo];
+export const PRODUCT_LIST = [PRODUCTS.lotus, PRODUCTS.sysinfo, PRODUCTS.play];

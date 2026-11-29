@@ -10,6 +10,7 @@ const FOOTER_SECTIONS = [
       { label: "Lotus Browser", href: "/products/lotus" },
       { label: "Previous Versions", href: "/products/lotus/versions" },
       { label: "SysInfo", href: "/products/sysinfo" },
+      { label: "LotusPlay", href: "/products/play" },
     ],
   },
   {
