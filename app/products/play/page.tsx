@@ -86,13 +86,16 @@ export default function LotusPlayPage() {
       </header>
 
       <section className="cta" id="download">
-        <a className="btn-lotus btn-green" href={PRODUCTS.play.downloadUrl} target="_blank" rel="noopener noreferrer">
+        <a className="btn-lotus btn-green" href={PRODUCTS.play.downloadUrl}>
           <img src="/logo.png" alt="" />
-          Download LotusPlay
+          Get it on Lotus Games
         </a>
         <p className="fine-print">
           Free · Windows x64 · Closed source ·{" "}
           <a href={SITE.discordUrl} target="_blank" rel="noopener noreferrer">Questions? Ask in our Discord</a>
+        </p>
+        <p className="fine-print">
+          LotusPlay is now released only on Lotus Games. Install Lotus Games, sign in, then add LotusPlay to your library.
         </p>
         <p className="fine-print">
           By downloading, you agree to the <a href="/terms">Terms of Service</a> and <a href="/privacy">Privacy Policy</a>.
@@ -113,6 +116,7 @@ export default function LotusPlayPage() {
         <h2 className="section-title" id="play-before-title">Before you start</h2>
         <p className="lead mt-2">LotusPlay connects to a console you already own, so a few things need to be in place first.</p>
         <ul className="plain-list">
+          <li>Lotus Games, where you install and update LotusPlay, and a Discord account to sign in to it.</li>
           <li>A PS4 or PS5 with Remote Play enabled, signed in to the same PlayStation Network account you use in LotusPlay.</li>
           <li>A console that is on or in rest mode, and up to date. LotusPlay reports when the console and app disagree on the Remote Play version.</li>
           <li>Windows 10 or 11 (x64) with the Microsoft Edge WebView2 runtime, which is used for the PlayStation Network sign-in window.</li>

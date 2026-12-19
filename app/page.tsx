@@ -8,7 +8,7 @@ export const metadata = {
 const STATS = [
   { value: String(PRODUCT_LIST.length), label: "Products", note: "tools we build and maintain" },
   { value: "Windows", label: "Platform", note: "Windows 10 & 11, plus Linux for SysInfo" },
-  { value: "Free", label: "To Use", note: "no accounts, no ads, no tracking" },
+  { value: "Free", label: "To Use", note: "no ads, and we never sell your data" },
 ];
 
 export default function Home() {
@@ -62,10 +62,10 @@ export default function Home() {
 
       <section className="page-card promo" aria-label="Featured product">
         <p className="eyebrow">Featured</p>
-        <h2 className="section-title">Meet {PRODUCTS.lotus.name}.</h2>
-        <p className="lead mt-2">{PRODUCTS.lotus.blurb}</p>
+        <h2 className="section-title">Meet {PRODUCTS.games.name}.</h2>
+        <p className="lead mt-2">{PRODUCTS.games.blurb}</p>
         <div className="links">
-          <a className="btn-primary" href={PRODUCTS.lotus.href}>Get Started</a>
+          <a className="btn-primary" href={PRODUCTS.games.href}>Get Started</a>
         </div>
       </section>
     </div>

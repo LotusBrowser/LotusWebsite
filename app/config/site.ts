@@ -35,6 +35,18 @@ export const PRODUCTS = {
     sourceUrl: 'https://github.com/LotusBrowser/SysInfo',
     tags: ['Windows x64', 'Linux x64', 'Free', 'Source-available']
   },
+  games: {
+    slug: 'games',
+    name: 'Lotus Games',
+    blurb:
+      'A game store for Windows, built with game developers in mind. Find and play games in one library, or submit your own without paying a $100 upload fee.',
+    shortBlurb: 'A game store built for developers',
+    href: '/products/games',
+    version: '1.0-beta',
+    downloadUrl: 'https://github.com/LotusBrowser/LotusGames/releases/download/1.0-beta/lotus-games.exe',
+    releasesUrl: 'https://github.com/LotusBrowser/LotusGames/releases',
+    tags: ['Windows x64', 'Free', 'Beta', 'Closed source']
+  },
   play: {
     slug: 'play',
     name: 'LotusPlay',
@@ -42,10 +54,10 @@ export const PRODUCTS = {
       'A third-party PlayStation Remote Play app for Windows. Stream your PS4 or PS5 to your PC with upscaling, a latency readout and quick controls, no browser tab required.',
     shortBlurb: 'Third-party PS Remote Play for Windows',
     href: '/products/play',
-    downloadUrl: 'https://github.com/LotusBrowser/LotusPlay/releases/latest',
+    downloadUrl: '/products/games',
     engineSourceUrl: 'https://github.com/Nixani/nixani-engine',
-    tags: ['Windows x64', 'Free', 'Closed source', 'Third-party']
+    tags: ['Windows x64', 'Free', 'On Lotus Games', 'Third-party']
   }
 };
 
-export const PRODUCT_LIST = [PRODUCTS.lotus, PRODUCTS.sysinfo, PRODUCTS.play];
+export const PRODUCT_LIST = [PRODUCTS.lotus, PRODUCTS.games, PRODUCTS.sysinfo, PRODUCTS.play];

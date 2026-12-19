@@ -5,31 +5,32 @@ export default function Page() {
     <section className="doc mx-auto w-full max-w-3xl px-4 py-10 sm:py-14">
       <div className="page-card">
     <h1>Terms of Service</h1>
-    <p className="effective">Last updated: November 28, 2026</p>
+    <p className="effective">Last updated: December 19, 2026</p>
 
-    <p>These Terms of Service (&quot;Terms&quot;) govern your use of this website (the &quot;Site&quot;) and your download and use of Lotus Browser, SysInfo by Lotus and LotusPlay (each a &quot;Product&quot;, together the &quot;Software&quot;), as well as the Lotus share service at share.browselotus.net (the &quot;Share Service&quot;). By downloading, installing, or using the Software or the Share Service, you agree to these Terms. If you do not agree, do not download or use them.</p>
+    <p>These Terms of Service (&quot;Terms&quot;) govern your use of this website (the &quot;Site&quot;) and your download and use of Lotus Browser, Lotus Games, SysInfo by Lotus and LotusPlay (each a &quot;Product&quot;, together the &quot;Software&quot;), as well as the Lotus share service at share.browselotus.net (the &quot;Share Service&quot;). By downloading, installing, or using the Software or the Share Service, you agree to these Terms. If you do not agree, do not download or use them.</p>
 
     <nav className="toc" aria-label="Table of contents">
       <p className="toc-title">On this page</p>
       <ol>
         <li><a href="#license">1. Software license</a></li>
         <li><a href="#sysinfo">2. SysInfo and the Share Service</a></li>
-        <li><a href="#eligibility">3. Eligibility</a></li>
-        <li><a href="#acceptable-use">4. Acceptable use</a></li>
-        <li><a href="#third-party">5. Third-party services</a></li>
-        <li><a href="#updates">6. Updates and availability</a></li>
-        <li><a href="#ip">7. Intellectual property</a></li>
-        <li><a href="#disclaimer">8. Disclaimer of warranties</a></li>
-        <li><a href="#liability">9. Limitation of liability</a></li>
-        <li><a href="#termination">10. Termination</a></li>
-        <li><a href="#changes">11. Changes to these Terms</a></li>
-        <li><a href="#law">12. Governing law</a></li>
-        <li><a href="#contact">13. Contact</a></li>
+        <li><a href="#games">3. Lotus Games</a></li>
+        <li><a href="#eligibility">4. Eligibility</a></li>
+        <li><a href="#acceptable-use">5. Acceptable use</a></li>
+        <li><a href="#third-party">6. Third-party services</a></li>
+        <li><a href="#updates">7. Updates and availability</a></li>
+        <li><a href="#ip">8. Intellectual property</a></li>
+        <li><a href="#disclaimer">9. Disclaimer of warranties</a></li>
+        <li><a href="#liability">10. Limitation of liability</a></li>
+        <li><a href="#termination">11. Termination</a></li>
+        <li><a href="#changes">12. Changes to these Terms</a></li>
+        <li><a href="#law">13. Governing law</a></li>
+        <li><a href="#contact">14. Contact</a></li>
       </ol>
     </nav>
 
     <h2 id="license">1. Software license</h2>
-    <p>LotusPlay is closed-source software provided free of charge for personal use, and is not covered by the License below. You may not copy, redistribute, reverse engineer or sell it, except where the licences of its bundled open-source components (such as Nixani Engine, which is under the GNU AGPL v3) give you those rights for those components.</p>
+    <p>Lotus Games and LotusPlay are closed-source software provided free of charge for personal use, and are not covered by the License below. Submitting your own games through Lotus Games is also allowed. You may not copy, redistribute, reverse engineer or sell either of them, except where the licences of its bundled open-source components (such as Nixani Engine, which is under the GNU AGPL v3) give you those rights for those components.</p>
     <p>Lotus Browser and SysInfo are provided to you free of charge and are licensed under the Lotus Source-Available License (the &quot;License&quot;). The full text is on our <a href="/license">Software License</a> page and is published with each Product&apos;s source code.</p>
     <p>In short, the License lets you download, view, and run the Software, and modify it for your own personal use. It does not let you distribute, publish, sublicense, or sell the Software or any modified version of it, or use it for commercial purposes. If these Terms and the License differ on your rights in the Software, the License controls.</p>
 
@@ -43,10 +44,20 @@ export default function Page() {
       <li>You will review a report before sharing it, as SysInfo&apos;s privacy filter removes only the identifiers described in the Privacy Policy.</li>
     </ul>
 
-    <h2 id="eligibility">3. Eligibility</h2>
+    <h2 id="games">3. Lotus Games</h2>
+    <p>Lotus Games is a game store that is currently in beta. You sign in with Discord, and you are responsible for activity on your account. Payments are not available during the beta, so games can be added to your library free of charge. Games from other developers belong to those developers.</p>
+    <p>There is no fee to submit a game. Submitting requires a developer license, which we may approve or decline. If you submit a game you agree that:</p>
+    <ul>
+      <li>You own the game and its artwork, or have the rights needed to distribute them;</li>
+      <li>You keep ownership of your game, and you allow us to store, review, display and distribute it through Lotus Games;</li>
+      <li>Your game does not contain malware or unlawful content;</li>
+      <li>We review submissions, and may decline or remove a game that breaches these Terms or to protect players.</li>
+    </ul>
+
+    <h2 id="eligibility">4. Eligibility</h2>
     <p>You must be at least 13 years old, or the minimum age of digital consent in your jurisdiction, to download or use the Software or the Share Service. If you are under the age of majority where you live, you may only use them with the involvement and consent of a parent or legal guardian.</p>
 
-    <h2 id="acceptable-use">4. Acceptable use</h2>
+    <h2 id="acceptable-use">5. Acceptable use</h2>
     <p>When using the Site, the Software, or the Share Service, you agree not to:</p>
     <ul>
       <li>Use them for any unlawful purpose or in violation of any applicable local, state, national, or international law;</li>
@@ -55,31 +66,31 @@ export default function Page() {
       <li>Use the Software or the Share Service to transmit malware, or to interfere with the security or normal operation of any device, network, or service, including by automated or excessive uploads.</li>
     </ul>
 
-    <h2 id="third-party">5. Third-party services</h2>
-    <p>Lotus Browser&apos;s address bar and new tab search are powered by DuckDuckGo. Your use of DuckDuckGo&apos;s search service is subject to DuckDuckGo&apos;s own terms and privacy practices, which we do not control. Any website you visit using Lotus Browser is likewise governed by that website&apos;s own terms and policies. Our source code and some downloads may be hosted on GitHub, and sign-in on this Site uses Discord, each under their own terms. LotusPlay is a third-party app that is not affiliated with or endorsed by Sony Interactive Entertainment. It connects to your own PlayStation console and signs in with PlayStation Network, and your use of those is subject to Sony&apos;s terms and policies. PlayStation, PS4, PS5 and DualSense are trademarks of Sony Interactive Entertainment. We are not responsible for the content, availability, or practices of third-party sites or services.</p>
+    <h2 id="third-party">6. Third-party services</h2>
+    <p>Lotus Browser&apos;s address bar and new tab search are powered by DuckDuckGo. Your use of DuckDuckGo&apos;s search service is subject to DuckDuckGo&apos;s own terms and privacy practices, which we do not control. Any website you visit using Lotus Browser is likewise governed by that website&apos;s own terms and policies. Our source code and some downloads may be hosted on GitHub, and sign-in on this Site and in Lotus Games uses Discord, each under their own terms. LotusPlay is distributed through Lotus Games and is a third-party app that is not affiliated with or endorsed by Sony Interactive Entertainment. It connects to your own PlayStation console and signs in with PlayStation Network, and your use of those is subject to Sony&apos;s terms and policies. PlayStation, PS4, PS5 and DualSense are trademarks of Sony Interactive Entertainment. We are not responsible for the content, availability, or practices of third-party sites or services.</p>
 
-    <h2 id="updates">6. Updates and availability</h2>
+    <h2 id="updates">7. Updates and availability</h2>
     <p>We may release updated versions of the Software from time to time, which may add, change, or remove features. We do not guarantee that any particular version of the Software, the Share Service, or this Site will remain available indefinitely, and we may modify or discontinue any of them at any time without liability to you.</p>
 
-    <h2 id="ip">7. Intellectual property</h2>
-    <p>Lotus, including its name, logo, and design, and the source code of both Products, is the property of its creator and is protected by applicable intellectual property laws. The Software is licensed, not sold, and the License grants only the rights it states. It does not grant any right to use the Lotus name or logo. Nothing in these Terms transfers any ownership rights to you.</p>
+    <h2 id="ip">8. Intellectual property</h2>
+    <p>Lotus, including its name, logo, and design, and the source code of the Products, is the property of its creator and is protected by applicable intellectual property laws. The Software is licensed, not sold, and the License grants only the rights it states. It does not grant any right to use the Lotus name or logo. Nothing in these Terms transfers any ownership rights to you.</p>
 
-    <h2 id="disclaimer">8. Disclaimer of warranties</h2>
+    <h2 id="disclaimer">9. Disclaimer of warranties</h2>
     <p>The Software and the Share Service are provided &quot;as is&quot; and &quot;as available,&quot; without warranties of any kind, whether express, implied, or statutory, including but not limited to implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that they will be uninterrupted, error-free, or completely secure. SysInfo reports are generated from information your system provides and may be incomplete or inaccurate, particularly on Linux, where some Windows-specific details are unavailable.</p>
 
-    <h2 id="liability">9. Limitation of liability</h2>
+    <h2 id="liability">10. Limitation of liability</h2>
     <p>To the fullest extent permitted by law, we will not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, profits, or revenue, arising out of or related to your use of, or inability to use, the Software or the Share Service, even if we have been advised of the possibility of such damages.</p>
 
-    <h2 id="termination">10. Termination</h2>
+    <h2 id="termination">11. Termination</h2>
     <p>These Terms remain in effect until terminated. Your license to the Software ends automatically if you breach the License, as the License provides, and we may suspend your access to the Share Service at any time if you fail to comply with these Terms. You may terminate this agreement at any time by deleting all copies of the Software and ceasing all use of it.</p>
 
-    <h2 id="changes">11. Changes to these Terms</h2>
+    <h2 id="changes">12. Changes to these Terms</h2>
     <p>We may update these Terms from time to time. If we make material changes, we will update the &quot;Last updated&quot; date at the top of this page. Your continued use of the Software or the Share Service after changes take effect constitutes acceptance of the revised Terms.</p>
 
-    <h2 id="law">12. Governing law</h2>
+    <h2 id="law">13. Governing law</h2>
     <p>These Terms are governed by the laws of the jurisdiction in which the Software&apos;s creator resides, without regard to conflict-of-law principles, unless otherwise required by mandatory consumer protection laws applicable to you.</p>
 
-    <h2 id="contact">13. Contact</h2>
+    <h2 id="contact">14. Contact</h2>
     <p>Questions about these Terms can be sent to <a href="mailto:staydrifting@voltaccept.com">staydrifting@voltaccept.com</a>.</p>
   </div>
     </section>
